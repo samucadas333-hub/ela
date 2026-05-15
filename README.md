@@ -1,65 +1,62 @@
-export default function SitePessoaEstranha() {
-  const coisasEstranhas = [
-    "Responde 'kkkk' depois de 3 dias",
-    "Some do nada e volta como se nada tivesse acontecido",
-    "Manda áudio de 0,5 segundos",
-    "Fala 'tenho que te contar uma coisa' e nunca conta",
-    "Fica online e não responde",
-    "Manda figurinha em momentos totalmente aleatórios",
-    "Consegue mudar de assunto em 0,2 segundos",
-  ];
-
+   export default function BeautyWebsite() {
   return (
-    <div className="min-h-screen bg-black text-white flex flex-col items-center justify-center p-6">
-      <div className="max-w-4xl w-full bg-zinc-900 rounded-3xl shadow-2xl p-8 border border-zinc-700">
-        <h1 className="text-5xl font-bold text-center mb-4">
-          O QUÃO ESTRANHA É ESSA PESSOA?
-        </h1>
+    <div className="min-h-screen bg-gradient-to-b from-pink-100 to-white text-gray-800 p-6">
+      <div className="max-w-4xl mx-auto">
+        <header className="text-center py-16">
+          <h1 className="text-5xl font-bold mb-4">Ela é Inesquecível</h1>
+          <p className="text-lg text-gray-600">
+            Um pequeno site descrevendo toda a beleza e personalidade dela.
+          </p>
+        </header>
 
-        <p className="text-center text-zinc-300 text-lg mb-8">
-          Uma análise extremamente científica da pessoa com quem eu converso.
-        </p>
-
-        <div className="grid md:grid-cols-2 gap-6">
-          <div className="bg-zinc-800 p-6 rounded-2xl">
-            <h2 className="text-2xl font-semibold mb-4">
-              Nível de Estranheza
-            </h2>
-
-            <div className="w-full bg-zinc-700 rounded-full h-8 overflow-hidden">
-              <div className="bg-red-500 h-8 w-[97%] flex items-center justify-center font-bold">
-                97%
-              </div>
-            </div>
-
-            <p className="mt-4 text-zinc-300">
-              Resultado preocupante. Estudos mostram que essa pessoa provavelmente
-              escuta música triste olhando pela janela.
+        <section className="grid md:grid-cols-2 gap-6 mb-10">
+          <div className="bg-white rounded-3xl shadow-lg p-6">
+            <h2 className="text-2xl font-semibold mb-3">O Sorriso</h2>
+            <p>
+              O sorriso dela consegue iluminar qualquer lugar. É aquele tipo de sorriso
+              que transmite calma, felicidade e faz qualquer momento parecer melhor.
             </p>
           </div>
 
-          <div className="bg-zinc-800 p-6 rounded-2xl">
-            <h2 className="text-2xl font-semibold mb-4">
-              Características Detectadas
-            </h2>
-
-            <ul className="space-y-3">
-              {coisasEstranhas.map((item, index) => (
-                <li
-                  key={index}
-                  className="bg-zinc-700 rounded-xl p-3 text-zinc-200"
-                >
-                  {item}
-                </li>
-              ))}
-            </ul>
+          <div className="bg-white rounded-3xl shadow-lg p-6">
+            <h2 className="text-2xl font-semibold mb-3">O Jeito Dela</h2>
+            <p>
+              Mais do que aparência, o jeito dela chama atenção. A forma como fala,
+              ri e trata as pessoas faz dela alguém realmente especial.
+            </p>
           </div>
-        </div>
+        </section>
 
-        <div className="mt-8 bg-gradient-to-r from-red-500 to-pink-500 rounded-2xl p-6 text-center">
-          <h2 className="text-3xl font-bold mb-2">
-            Diagnóstico Final
-          </h2>
+        <section className="bg-white rounded-3xl shadow-lg p-8 mb-10">
+          <h2 className="text-3xl font-bold mb-4 text-center">Por Que Ela é Tão Especial?</h2>
+          <p className="text-lg leading-8 text-center">
+            Porque a beleza dela vai além do que os olhos conseguem ver. Está nos detalhes,
+            nas atitudes e na presença que ela transmite. Ela consegue ser única sem nem tentar.
+          </p>
+        </section>
 
-          <p className="text-lg">
-            Essa pessoa definitivamente não é nor
+        <section className="grid md:grid-cols-3 gap-6 mb-10">
+          <div className="bg-pink-50 rounded-2xl p-5 shadow-md">
+            <h3 className="font-bold text-xl mb-2">Olhar</h3>
+            <p>Um olhar marcante que passa confiança e delicadeza ao mesmo tempo.</p>
+          </div>
+
+          <div className="bg-pink-50 rounded-2xl p-5 shadow-md">
+            <h3 className="font-bold text-xl mb-2">Personalidade</h3>
+            <p>Ela consegue ser divertida, inteligente e carismática naturalmente.</p>
+          </div>
+
+          <div className="bg-pink-50 rounded-2xl p-5 shadow-md">
+            <h3 className="font-bold text-xl mb-2">Energia</h3>
+            <p>A presença dela muda o clima de qualquer lugar de um jeito positivo.</p>
+          </div>
+        </section>
+
+        <footer className="text-center py-8 text-gray-500">
+          Feito especialmente para alguém incrível.
+        </footer>
+      </div>
+    </div>
+  );
+}
+         
